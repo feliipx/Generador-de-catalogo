@@ -5,9 +5,9 @@ Este programa genera catálogos de vinos en formato PDF basándose en una base d
 ## Características
 
 - **Formato de página**: Tamaño carta (Letter)
-- **Distribución**: 7 filas x 3 columnas = 21 productos por página
+- **Distribución**: 6 filas x 3 columnas = 21 productos por página, se puede modificar la distribución desde la interfaz
 - **Información mostrada**: Código, descripción, precio e imagen del producto
-- **Paginación automática**: Si hay más de 21 productos, se crean nuevas páginas automáticamente
+- **Paginación automática**: Si hay más del limite de productos, se crean nuevas páginas automáticamente
 
 ## Requisitos
 
@@ -88,3 +88,4 @@ Cada producto en el catálogo incluye:
 - Las descripciones largas se truncan automáticamente para ajustarse al espacio disponible
 - El formato PDF se optimiza para impresión en tamaño carta
 - Se incluyen bordes negros alrededor de cada producto para mejor presentación
+
