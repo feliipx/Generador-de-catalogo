@@ -50,13 +50,16 @@ Carpeta que contenga las imágenes de los productos con el formato:
    ```bash
    python opa.py
    ```
-
-2. **Seleccionar archivos**:
+2. **Generar build para programa ejecutable**:
+   ```bash
+   python -m PyInstaller --onefile --windowed --name="GeneradorCatalogos" opa.py
+   ```
+3. **Seleccionar archivos**:
    - Hacer clic en "Seleccionar Base de Datos CSV" y elegir el archivo `DB COMPLETA.csv`
    - Hacer clic en "Seleccionar Lista de Códigos (.txt)" y elegir el archivo con los códigos
    - Hacer clic en "Seleccionar Carpeta de Imágenes" y elegir la carpeta con las imágenes
 
-3. **Generar catálogo**:
+4. **Generar catálogo**:
    - Una vez seleccionados todos los archivos, el botón "Generar Catálogo PDF" se habilitará
    - Hacer clic en "Generar Catálogo PDF"
    - Elegir ubicación para guardar el archivo PDF
@@ -88,4 +91,5 @@ Cada producto en el catálogo incluye:
 - Las descripciones largas se truncan automáticamente para ajustarse al espacio disponible
 - El formato PDF se optimiza para impresión en tamaño carta
 - Se incluyen bordes negros alrededor de cada producto para mejor presentación
+
 
